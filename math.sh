@@ -1,6 +1,6 @@
-# Note: No spaces allowed before 
-# or after the '=' operator
-# This comment added after while 
-# file is residing in the staging area
+# Note: No spaces allowed before or after "="
+# Add a and b
 a=1
 b=2
+let c=$a+$b
+echo $c
