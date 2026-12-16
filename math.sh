@@ -2,12 +2,8 @@
 # Add variable names: 'a' and 'b'
 a=1
 b=2
->>>
 # These lines beleow are for testing only
->>>
-#
 echo $a
 echo $b
 let c=$a+$b
-echo $c
-
+printf "This is the answer: %d\n" $c
